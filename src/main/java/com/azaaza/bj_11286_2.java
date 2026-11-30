@@ -39,5 +39,4 @@ public class bj_11286_2 {
     }
     System.out.println(sb.toString());
   }
-  
 }
